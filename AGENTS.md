@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## LexForge rules
+- Regulation data and conflict logic live in src/lib/lexforge.ts as static data; no backend — keeps the MVP demo-runnable offline.
+- Every requirement carries a status (linked / needs-research / mock); summaries are paraphrased, never quoted — avoids invented legal citations.
